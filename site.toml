@@ -9,3 +9,23 @@ logo = "assets/logo.svg"
 shloka = "न देवो विद्यते काष्ठे न पाषाणे न मृण्मये ।\nभावे हि विद्यते देवस्तस्माद्भावो हि कारणम् ॥"
 shloka_meaning = "The divine is not in wood, stone or clay; it lives in feeling, so feeling is what matters."
 shloka_source = "Cāṇakya Nīti 8.11 (8.12 in some editions; attribution traditional)"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Every emoji, a few letters away."
+more = "bhava is the emoji picker for Vyom: a grid with your recents first, a category rail, skin tones per emoji and a big preview. Pick one and it's typed into the window you were in."
+still = "assets/tour/still.webp"   # the panel alone, on M82 (until its tour is made)
+
+[[ideas]]
+title = "Recents first"
+text = "The ones you use most are at the top before you type a letter."
+icon = "eye"
+
+[[ideas]]
+title = "Skin tones per emoji"
+text = "Each emoji keeps the tone you chose for it."
+icon = "look"
+
+[[ideas]]
+title = "Typed where you were"
+text = "Pick one and it lands in the window you came from."
+icon = "keys"
