@@ -29,3 +29,38 @@ icon = "look"
 title = "Typed where you were"
 text = "Pick one and it lands in the window you came from."
 icon = "keys"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh bhava /home/yash/.cache/vayu-tours/wt-pub/bhava); times in seconds
+[tour]
+len = 36
+label = "A 36 second tour of bhava: emoji by meaning, vim keys on the grid, skin tones, remembered, every category, one key"
+
+[[tour.chapters]]
+t = 0
+name = "bhava"
+keys = []
+
+[[tour.chapters]]
+t = 6.0
+name = "Emoji by meaning"
+keys = ["Super", "."]
+
+[[tour.chapters]]
+t = 12.4
+name = "Vim keys on the grid"
+keys = ["h", "j", "k", "l"]
+
+[[tour.chapters]]
+t = 19.0
+name = "Skin tones, remembered"
+keys = ["t"]
+
+[[tour.chapters]]
+t = 23.2
+name = "Every category, one key"
+keys = ["H", "L"]
+
+[[tour.chapters]]
+t = 31.8
+name = "Install"
+keys = []
